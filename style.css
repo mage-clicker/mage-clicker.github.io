@@ -112,9 +112,13 @@ hr {
 }
 
 .hero { text-align: center; padding: 1.4rem 0 0.4rem; }
-.hero img { border-radius: 26px; box-shadow: 0 12px 40px rgba(124, 92, 255, 0.45); }
+.hero > img { border-radius: 26px; box-shadow: 0 12px 40px rgba(124, 92, 255, 0.45); }
 .hero h1 { font-size: 2.4rem; margin-top: 1rem; }
 .tagline { color: var(--muted); font-size: 1.15rem; margin-top: 0; }
+/* Google Play's official badge, as Google provides it (unaltered; its clear space is in the image). */
+.store { margin: 1.1rem 0 0.2rem; }
+.store a { display: inline-block; line-height: 0; }
+.trademark { margin-top: 2.2rem; color: var(--muted); font-size: 0.82rem; }
 
 .links { list-style: none; padding: 0; }
 .links li {
